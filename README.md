@@ -14,6 +14,8 @@ A professional portfolio website showcasing my work as a Backend Developer speci
 
 ### Web Applications
 - **Student Attendance Management System**: QR code-based attendance tracking system
+- **Trabacco**: Web and mobile application with geo-mapping, AI assistant, and tobacco production monitoring
+- **PayrollEmp**: Web and mobile payroll management system for employee payroll computation and tracking
 
 ### Mobile Applications
 - **Trabacco**: Web and mobile application with geo-mapping, AI assistant, and tobacco production monitoring
@@ -30,8 +32,8 @@ A professional portfolio website showcasing my work as a Backend Developer speci
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/antonino-portfolio.git
-cd antonino-portfolio
+git clone https://github.com/nino-pixel/antoninoportfolio.io.git
+cd antoninoportfolio.io
 ```
 
 2. Install dependencies:
@@ -56,52 +58,17 @@ npm run build
 
 The built files will be in the `dist` directory.
 
-## 📸 Adding Project Images
-
-To add project images:
-
-1. Create an `images` folder in the `public` directory:
-```bash
-mkdir public/images
-```
-
-2. Add your project images with the following names:
-   - `attendance-system.jpg` - For Student Attendance Management System
-   - `trabacco.jpg` - For Trabacco project
-   - `payrollemp.jpg` - For PayrollEmp project
-
-3. The images will automatically be displayed in the project cards.
-
 ## 🌐 Deploying to GitHub Pages
 
-1. Install `gh-pages` package:
-```bash
-npm install --save-dev gh-pages
-```
-
-2. Add deploy script to `package.json`:
-```json
-"scripts": {
-  "deploy": "npm run build && gh-pages -d dist"
-}
-```
-
-3. Deploy:
-```bash
-npm run deploy
-```
+This portfolio uses a single HTML file (`index.html`) for easy deployment. Simply push the `index.html` file and `images` folder to your repository.
 
 ## 📝 Personal Information
 
 - **Name**: Antonino R Balinado Jr.
-- **Education**: BSIT 4 WMAD
-- **Specialization**: Backend Development (Laravel, PHP)
+- **Role**: Backend Developer
 - **Email**: antoninobalinado756@gmail.com
 - **Phone**: 09391142105
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
+- **Facebook**: [ninobalinadojr](https://www.facebook.com/ninobalinadojr/)
 
 ---
 
