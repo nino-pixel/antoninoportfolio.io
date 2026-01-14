@@ -95,13 +95,6 @@ const Projects = () => {
                   src={project.image} 
                   alt={project.title}
                   className="project-image"
-                  onError={(e) => {
-                    console.error('Failed to load project image:', e.target.src);
-                    // Fallback: try without base URL
-                    if (e.target.src.includes(baseUrl) && baseUrl !== '/') {
-                      e.target.src = e.target.src.replace(baseUrl, '/');
-                    }
-                  }}
                 />
                 <div className="project-overlay">
                   <span className="project-category">{project.category === 'web' ? 'Web' : 'Mobile'}</span>

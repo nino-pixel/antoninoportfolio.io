@@ -7,18 +7,10 @@ const About = () => {
         <div className="about-content">
           <div className="profile-image-container">
             <img 
-              src={import.meta.env.BASE_URL + 'images/profile.jpg'}
+              src={`${import.meta.env.BASE_URL}images/profile.jpg`}
               alt="Antonino R Balinado Jr." 
               className="profile-image"
               loading="eager"
-              onLoad={() => console.log('Profile image loaded successfully')}
-              onError={(e) => {
-                console.error('Failed to load image from:', e.target.src);
-                // Fallback: try without base URL
-                if (e.target.src.includes(import.meta.env.BASE_URL)) {
-                  e.target.src = '/images/profile.jpg';
-                }
-              }}
             />
           </div>
           <div className="about-text">
